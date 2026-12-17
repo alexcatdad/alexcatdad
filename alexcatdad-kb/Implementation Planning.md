@@ -39,6 +39,10 @@ A good execution slice should leave behind:
 - verification appropriate to the risk
 - updated decision, readiness, or blocker notes when the work changes repo truth
 
+## Profile delivery
+
+Maintain the [JSON profile](../resume.json) and [attachment prompt](../prompt.md) together. Use the [release guide](../RESUME.md) to prepare a version with a copyable prompt and tagged links. Draft edits stay separate from released versions. Website integration is a separate step.
+
 ## Success Criteria
 
 Planning is doing its job if:

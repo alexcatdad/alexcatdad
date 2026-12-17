@@ -1,7 +1,11 @@
 ## Hi there 👋
 
+[Get my résumé and copy the prompt](https://github.com/alexcatdad/alexcatdad/releases/latest) · [How to use it](RESUME.md)
+
+Ask your assistant about my work, compare a role or create a tailored CV. The prompt links to a specific version of my public profile.
+
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alexcatdad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/alex.alexandrescu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:github@escu.dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alexcatdad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:github@escu.dev)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=alexcatdad&theme=calm_pink&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=alexcatdad&theme=calm_pink&hide_border=false)<br/>

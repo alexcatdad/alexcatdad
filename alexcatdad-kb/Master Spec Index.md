@@ -38,3 +38,4 @@ Use this note when you want a stable reading path through repo truth, execution,
 - [[Human Input Checklist]]
 - [[Decision Log]]
 
+- [Résumé and evaluation guide](../RESUME.md)

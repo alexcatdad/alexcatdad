@@ -1,0 +1,17 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "alexcatdad-profile",
+      "devDependencies": {
+        "@jsonresume/schema": "1.11.0",
+      },
+    },
+  },
+  "packages": {
+    "@jsonresume/schema": ["@jsonresume/schema@1.11.0", "", { "dependencies": { "jsonschema": "^1.4.1" } }, "sha512-YqA4fpvGYBJTJNiM5LJge6PRtrRu+jUIUVjhMdy/dA8gLaLx95BgRzFW6kFfYPuBFPY2wcT1YhA3wxAayjcMOw=="],
+
+    "jsonschema": ["jsonschema@1.5.0", "", {}, "sha512-K+A9hhqbn0f3pJX17Q/7H6yQfD/5OXgdrR5UE12gMXCiN9D5Xq2o5mddV2QEcX/bjla99ASsAAQUyMCCRWAEhw=="],
+  }
+}

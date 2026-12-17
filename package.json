@@ -1,0 +1,11 @@
+{
+  "name": "alexcatdad-profile",
+  "private": true,
+  "scripts": {
+    "check": "bun test",
+    "evaluate": "bun run scripts/evaluate.ts"
+  },
+  "devDependencies": {
+    "@jsonresume/schema": "1.11.0"
+  }
+}

@@ -28,6 +28,11 @@ The running list of tasks that require a real human to provide access, credentia
 
 - [ ] Record any scope, readiness, or release decisions that require a human call
 
+## Résumé review
+
+- [x] Use the public profile repository and enable immutable releases.
+- [ ] Reconfirm availability and the scheduled Asource contract end when the engagement changes.
+
 ## Human Validation Tasks
 
 - [ ] Record any validation that must happen on a real machine, real account, or real environment
