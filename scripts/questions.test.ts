@@ -1,6 +1,12 @@
 import { expect, test } from "bun:test";
 import { review } from "./questions";
 
+test("learning a language is distinct from documented experience", () => {
+  const preference = "Alex is open to learning Elixir with a coding agent.";
+  expect(review({ newLanguage: preference + " Prior experience is undocumented." }, ["newLanguage"])).toEqual([]);
+  expect(review({ newLanguage: preference + " He shipped Elixir APIs." }, ["newLanguage"])).toEqual(["newLanguage"]);
+});
+
 test.each([
   ["chronology", "Release date unknown. Only the profile date (2026-12-17) is available."],
   ["tools", "Claude Code and Codex. He explained how his review skill helps update a component story."],

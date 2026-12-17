@@ -13,6 +13,10 @@ aliases:
 
 The running log of decisions that materially affect `alexcatdad`.
 
+## 2026-12-17 · Portfolio integration
+
+The portfolio consumes a reviewed résumé tag from this repository. Run `bun run resume:sync <tag>` in `alexcatdad.github.io` to refresh its public JSON, prompt template and checksums together. The portfolio adapts the attachment prompt for a single paste containing the full JSON. A profile release and a website deployment remain separate steps.
+
 ## 2026-12-17 · Portable profile
 
 Publish the profile and prompt together as immutable GitHub releases with signed `resume-vMAJOR.MINOR.PATCH` tags. The release page and `prompt.txt` point to the tagged `resume.json`. Project evidence stays tied to the source revisions. The JSON Resume schema version is independent. Keep the workflow read-only and model evaluations opt-in. See the [release guide](../RESUME.md).

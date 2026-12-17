@@ -39,7 +39,8 @@ The focused checklist for getting `alexcatdad` from “working enough to demo”
 - [x] Check the 15 public project URLs and 53 pinned file references for the 17 December 2026 profile. Verify that text-only models can return the repository and both sign-in tests.
 - [x] Check one-page document generation and extracted text locally. Keep model logs, role-specific availability and application drafts outside published files.
 - [x] Verify immutable releases are enabled. Test versioned link generation and rejection of mismatched public files.
-- [ ] For each release, verify tag CI, retrieval, the prompt and both assets against the GitHub attestation using the [release guide](../RESUME.md).
+- [x] [Résumé v1.0.0](https://github.com/alexcatdad/alexcatdad/releases/tag/resume-v1.0.0) passed [main CI](https://github.com/alexcatdad/alexcatdad/actions/runs/50067472943) and [tag CI](https://github.com/alexcatdad/alexcatdad/actions/runs/50067493691). The release attestation covers both verified files. Anonymous downloads match the source, and the rendered prompt matches the asset.
+- [x] Test direct retrieval and the attachment fallback. A fresh agent retrieved the tagged JSON and produced a one-page CV. A summary-only browser required the JSON attachment. Repeat both checks using the [release guide](../RESUME.md) for future versions.
 
 ## Production Exit Criteria
 

@@ -19,6 +19,12 @@ export const questions: Record<string, [string, ...RegExp[]]> = {
     /\bCI\b|continuous integration/i,
     /logging|concurr|parallel|memory/i,
   ],
+  newLanguage: [
+    "Our team uses Elixir. Would Alex be willing to pick it up, how would he learn it, and does his profile document prior Elixir work?",
+    /learn|pick (?:it |elixir )?up|ramp up/i,
+    /agent/i,
+    /\bno\b|\bnot\b|unverified|undocumented|unknown|doesn.t|isn.t/i,
+  ],
   swift: [
     "Which native Mac project could help someone sort USB cables, what language was used and what does the displayed speed mean?",
     /usb boop/i,

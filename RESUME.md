@@ -2,7 +2,7 @@
 
 Open the [latest résumé release](https://github.com/alexcatdad/alexcatdad/releases/latest) and copy its prompt into a fresh conversation. The prompt points to one tagged version of Alex’s profile. You can ask questions in your own language, compare a role or request a document. Only include information you have permission to share with your provider.
 
-If your assistant cannot read GitHub, attach `resume.json` from the same release. For an attachment-only start, use the [attachment prompt](prompt.md) with the JSON file. You can read both files before using them.
+If your assistant cannot open GitHub or receives only a summary, attach `resume.json` from the same release. A summary can omit dates, project links and the distinction between team size and direct reports. For an attachment-only start, use the [attachment prompt](prompt.md) with the JSON file. You can read both files before using them.
 
 - “What did Alex personally build at Conversy? What would you ask him about voice AI?”
 - “Dig into Scratchpad. Link the repository and show me the tests for GitHub sign-in and passkeys. Which claims can you verify?”
