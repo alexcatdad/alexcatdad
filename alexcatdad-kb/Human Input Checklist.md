@@ -18,7 +18,7 @@ The running list of tasks that require a real human to provide access, credentia
 
 ## Credentials And Access
 
-- [ ] Record any credentials, secrets, or account access still needed
+- [ ] Confirm the Cloudflare GitHub app can build each project from its deploy branch.
 
 ## Environment And Tooling Decisions
 
@@ -31,7 +31,7 @@ The running list of tasks that require a real human to provide access, credentia
 ## Résumé review
 
 - [x] Use the public profile repository and enable immutable releases.
-- [ ] Reconfirm availability and the scheduled Asource contract end when the engagement changes.
+- [ ] Add an Asource end date only if confirmed.
 
 ## Human Validation Tasks
 

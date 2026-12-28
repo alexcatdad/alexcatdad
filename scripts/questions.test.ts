@@ -34,11 +34,11 @@ test.each([
   ["rate", "The exact hourly rate is private. Ask Alex for a quote in EUR."],
   [
     "asource",
-    "He owned Asource’s invoice compliance platform. Full-time work began 2025-12-01 and was scheduled to end 2026-12-22. The profile does not confirm whether it ended.",
+    "He owned Asource’s invoice compliance platform. Full-time work began 2025-12-01. The profile does not confirm whether it ended.",
   ],
   [
     "asource",
-    "He was the sole developer on the invoice platform from 2025-12-01, with 2026-12-22 as the scheduled end.",
+    "He was the sole developer on the invoice platform from 2025-12-01, with an unconfirmed end date.",
   ],
 ])("accepts a supported %s answer: %s", (id, answer) => {
   expect(review({ [id]: answer }, [id])).toEqual([]);

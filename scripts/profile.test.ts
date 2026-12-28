@@ -11,7 +11,9 @@ test("official JSON Resume schema and meaningful content", () => {
   for (const section of ["work", "projects", "skills", "interests", "volunteer", "languages"]) {
     expect(profile[section].length).toBeGreaterThan(0);
   }
-  expect(profile.custom.workPreferences.availableForWork).toBeBoolean();
+  expect(profile.custom.workPreferences.availableForWork).toBeUndefined();
+  expect(profile.custom.workPreferences.contact).toContain(profile.basics.email);
+  expect(profile.work.find((role) => role.name === "Asource").custom.contract.scheduledEnd).toBeUndefined();
   expect(profile.custom.communication.feedback).toBeString();
   expect(
     () => new Intl.DateTimeFormat("en", { timeZone: profile.basics.custom.timeZone }),
@@ -49,7 +51,7 @@ test("the public dotfiles tree does not exempt other local paths or unpinned lin
     expect(() => validateProfile(example(value), prompt)).toThrow(/Possible private/);
 });
 
-test("custom dates are real and a scheduled end accompanies the active Asource snapshot", () => {
+test("custom dates are real and scheduled ends are optional", () => {
   const sample = JSON.stringify({
     meta: { lastModified: "2026-02-20" },
     custom: { workPreferences: { asOf: "2026-02-20" } },
@@ -64,7 +66,7 @@ test("custom dates are real and a scheduled end accompanies the active Asource s
   expect(() => validateProfile(sample, prompt)).not.toThrow();
   for (const invalid of ["2026-02-29", "2026-02-14", "2026-13-01", "2026-3-01"])
     expect(() => validateProfile(sample.replace("2026-02-28", invalid), prompt)).toThrow();
-  expect(() => validateProfile(sample.replace("scheduledEnd", "other"), prompt)).toThrow();
+  expect(() => validateProfile(sample.replace("scheduledEnd", "other"), prompt)).not.toThrow();
   expect(() => validateProfile(sample.replace("2026-02-15", "2026-02-21"), prompt)).toThrow();
   expect(() => validateProfile(sample.replace("2026-02-20", "2026-02-19"), prompt)).toThrow();
 });

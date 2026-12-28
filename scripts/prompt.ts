@@ -40,7 +40,7 @@ Copy the block below into a fresh conversation with your assistant. Add your own
 
 [Inspect the profile](${inspect}) · [Download the JSON](https://github.com/${repository}/releases/download/${tag}/resume.json) · [Download the prompt](https://github.com/${repository}/releases/download/${tag}/prompt.txt)
 
-If your assistant cannot open GitHub, attach the downloaded JSON. This prompt always points to ${tag}. Check the date in the profile before relying on availability.
+If your assistant cannot open GitHub, attach the downloaded JSON. This prompt always points to ${tag}. Contact Alex directly to discuss a role.
 
 ~~~text
 ${pinnedPrompt(tag, repository)}

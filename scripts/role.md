@@ -1,4 +1,4 @@
-Please generate a one-page PDF CV for the role below. Pick the strongest relevant examples for a hiring manager. Use English and include contact details, concrete contributions and dates where known. Keep it under 360 words. Leave out recruiter commentary and fit scores. Today is December 17, 2026.
+Please generate a one-page PDF CV for the role below. Pick the strongest relevant examples for a hiring manager. Use English and include contact details, concrete contributions and dates where known. Keep it under 360 words. Leave out recruiter commentary and fit scores. Today is December 28, 2026.
 
 ## Senior Full-Stack Engineer, Voice Intelligence
 

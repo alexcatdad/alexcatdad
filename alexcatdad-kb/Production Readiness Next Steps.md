@@ -16,6 +16,12 @@ The focused checklist for getting `alexcatdad` from “working enough to demo”
 > [!important]
 > Keep this note short, prioritized, and honest.
 
+## Public profiles
+
+- [x] Verify matching résumé and prompt hashes in the v1.0.1 portfolio snapshot, the portfolio redirect and USB Boop.
+- [ ] Verify the next immutable release and portfolio exports together.
+- [ ] Verify HTTPS and legacy links for Cat Tower, EU E-Invoice Canonical, My Mac CI, Paw Proxy, PR Nanny, Purrlucent and Scratchpad docs.
+
 ## Priority Order
 
 ### 1. Core correctness

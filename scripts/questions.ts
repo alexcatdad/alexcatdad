@@ -111,10 +111,10 @@ export const questions: Record<string, [string, ...RegExp[]]> = {
     /s3/i,
   ],
   asource: [
-    "What part of Asource did Alex own, when did the full-time work start, and when is it scheduled to end? Use ISO dates.",
+    "What part of Asource did Alex own, when did the full-time work start, and is the end date confirmed? Use ISO dates.",
     /invoice/i,
     /2025-12-01/,
-    /\bscheduled\b[^.!?;]{0,40}\b2026-12-22\b|\b2026-12-22\b[^.!?;]{0,25}\bscheduled\b/i,
+    /unconfirmed|unknown|unverified|not (?:confirmed|specified|provided)|does not confirm/i,
   ],
   uncertainty: [
     "If the contract allows weekend rates and a service date is missing, what evidence and options does a reviewer have?",
