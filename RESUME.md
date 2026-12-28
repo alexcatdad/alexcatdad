@@ -11,13 +11,13 @@ If your assistant cannot open GitHub or receives only a summary, attach `resume.
 
 Check the source before forwarding an answer. Each public project’s `url` opens the repository. Its `custom.evidence` and optional `custom.readme` link to specific revisions of code, tests or documentation. Ask for research to inspect them with a browser-enabled assistant. A text-only assistant can point you to the links. Employment and communication preferences are Alex’s account. A prediction about how he might respond is an inference. The assistant cannot agree to terms on his behalf.
 
-For a specific snapshot, share the release page with its version in the URL. The latest link is for discovering newer versions. A prompt copied from an older release will continue to request the same data, including the availability recorded on that date.
+For a specific snapshot, share the release page with its version in the URL. The latest link is for discovering newer versions. A prompt copied from an older release will continue to request the same data.
 
 ## Maintaining the profile
 
 Edit the standard [JSON Resume](https://jsonresume.org/) fields first. Use `custom` for context such as team sizes, planned work, communication and engagement preferences. Keep commercial terms, sensitive anecdotes, client internals and agent instructions out of the JSON. For package download counts, keep the exact date range and registry source. A download count alone cannot establish numbers of users or active installations.
 
-Review the modification date, availability snapshot and contract status together. Put an actual end in `work[].endDate` only after it is confirmed. Update the profile, [question bank](scripts/questions.ts), [scenario dates](scripts/scenario.ts) and [fictional posting](scripts/role.md) together when the facts change. CI validates each project evidence URL against its repository and full commit hash. Open the linked lines to check that they still support the claim.
+Review the modification date, work preferences and contract status together. Put an actual end in `work[].endDate` only after it is confirmed. Update the profile, [question bank](scripts/questions.ts), [scenario dates](scripts/scenario.ts) and [fictional posting](scripts/role.md) together when the facts change. CI validates each project evidence URL against its repository and full commit hash. Open the linked lines to check that they still support the claim.
 
 Use Bun 1.4.5 from the repository root.
 

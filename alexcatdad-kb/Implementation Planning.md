@@ -39,6 +39,10 @@ A good execution slice should leave behind:
 - verification appropriate to the risk
 - updated decision, readiness, or blocker notes when the work changes repo truth
 
+## Website rollout
+
+Keep project sources in their own repositories. Follow the [migration guide](https://github.com/alexcatdad/ci-actions#move-a-github-pages-site-to-workers-static-assets). Verify an automatic build of the exact deploy commit and check assets and deep links before enabling legacy redirects.
+
 ## Profile delivery
 
 Maintain the [JSON profile](../resume.json) and [attachment prompt](../prompt.md) together. Use the [release guide](../RESUME.md) to prepare a version with a copyable prompt and tagged links. Draft edits stay separate from released versions. Website integration is a separate step.

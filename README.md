@@ -1,90 +1,20 @@
-## Hi there 👋
+# Hi, I’m Alex 👋
 
-[Get my résumé and copy the prompt](https://github.com/alexcatdad/alexcatdad/releases/latest) · [How to use it](RESUME.md)
+I write code, rescue cats and have a soft spot for cars that barely run. I’m a full-stack engineer in Bucharest. I’ve been building software since 2010, from invoice review systems to tools that help engineering teams work with coding agents.
 
-Ask your assistant about my work, compare a role or create a tailored CV. The prompt links to a specific version of my public profile.
+A lot of my personal projects start with a small annoyance. I had a pile of USB cables and no easy way to tell which ones could actually move data at speed. That’s how I ended up writing a Mac app to sort them.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alexcatdad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:github@escu.dev)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=alexcatdad&theme=calm_pink&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=alexcatdad&theme=calm_pink&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=alexcatdad&theme=calm_pink&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Things I build
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=alexcatdad&theme=calm_pink&no-frame=false&no-bg=false&margin-w=4)
+- [Scratchpad](https://github.com/alexcatdad/scratchpad) keeps decisions and context available to Claude Code and Codex across Git worktrees.
+- [Paw Proxy](https://github.com/alexcatdad/paw-proxy) gives each worktree its own local URL and finds a free port.
+- [PR Nanny](https://github.com/alexcatdad/pr-nanny) puts pull requests, review requests and CI results in the macOS menu bar.
+- [My Mac CI](https://github.com/alexcatdad/my-mac-ci) runs GitHub Actions jobs on spare Macs.
+- [USB Boop](https://github.com/alexcatdad/usb-boop) shows the speed a USB device actually negotiated with your Mac.
+- [Cat Tower](https://github.com/alexcatdad/cat-tower-game) is a tower defense game in Godot. Seeded simulations let me replay the same run while debugging.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## More about me
 
----
+[Portfolio](https://escu.dev/) · [Work history](https://escu.dev/work/) · [Résumé and AI prompt](https://github.com/alexcatdad/alexcatdad/releases/latest) · [Activity stats](https://escu.dev/stats/) · [GitHub notes](https://github.com/alexcatdad/alexcatdad/blob/main/GITHUB-NOTES.md)
 
-# 🕵️ GitHub's Hidden Features & Tricks
-
-A collection of things GitHub doesn't exactly advertise. Saving these here so I don't forget them.
-
-## 🔮 Secret Repos & Special Names
-
-| Repo name | What it does |
-|-----------|-------------|
-| `username/username` | Profile README — you're looking at it right now |
-| `username.github.io` | Free personal website at `https://username.github.io/` — auto-enables GitHub Pages |
-| `.github/FUNDING.yml` | Adds a "Sponsor" button to all your repos (supports Ko-fi, Patreon, custom URLs) |
-| `.github/ISSUE_TEMPLATE.md` | Pre-fills every new issue with your template |
-| `.github/PULL_REQUEST_TEMPLATE.md` | Pre-fills every new PR with your template |
-
-## 🔗 URL Hacks
-
-| Append this to a URL | What it does |
-|---------------------|-------------|
-| `?w=1` | Hides whitespace-only changes in diffs — see actual code changes |
-| `?ts=4` | Sets tab width to 4 instead of the default 8 |
-| `.diff` or `.patch` | On any PR/commit URL — raw diff output, pipeable to tools |
-| `#L52` or `#L53-L60` | Highlights specific lines in a file (shareable links) |
-| `?author=username` | Filters commits page by author |
-| `?timeline_per_page=1` | Forces pagination on long issue/PR threads |
-
-### Compare tricks
-
-- **Branch vs branch:** `/compare/branch1...branch2`
-- **Across forks:** `/compare/other-user:branch...your-branch`
-- **Time-based diffs:** `/compare/main@{1.day.ago}...main` — "what changed in the last day?"
-- **By date:** `/compare/main@{2024-10-04}...main`
-
-## ⌨️ Keyboard Shortcuts
-
-Press **`?`** on any GitHub page to see all shortcuts for that page. The best ones:
-
-| Key | What it does |
-|-----|-------------|
-| `t` | Fuzzy file finder — genuinely life-changing |
-| `w` | Branch switcher |
-| `s` | Focus search bar |
-| `l` | Edit labels on issues |
-| `y` | Rewrites URL to permanent SHA link — file will never 404 even if branch changes |
-| `r` | Highlight text in an issue, press `r` — auto-quotes it in your reply |
-
-## 🛠️ Actually Useful Hidden Stuff
-
-- **Gists are full git repos** — `git clone https://gist.github.com/{id}`, push commits, branch them. Free scratch repos
-- **Paste screenshots into issues/PRs** — just `Cmd+V`, it uploads automatically
-- **Close issues from commits** — `fixes #12` or `closes #12` in a commit message auto-closes the issue on merge
-- **Cross-repo issue refs** — `user/other-repo#5` links issues across repositories
-- **GitHub Actions cron jobs** — schedule workflows to run on a cron. Free automation for personal projects
-- **Secret gists** — unlisted (not private), great as free paste bins
-- **Quick license picker** — when creating a repo, there's a license dropdown most people never notice
-- **`status:success` filter** — on PR search, shows only PRs where CI passed
-
-## 🥚 Easter Eggs
-
-| What | How |
-|------|-----|
-| ASCII Pi to 336 decimals | Visit [github.com/π](https://github.com/%CF%80) |
-| ASCII Octocat | `curl https://api.github.com/octocat` |
-| Roguelike commit garden | `gh repo garden` in GitHub CLI (navigate with vim keys) |
-| 3D contribution skyline | Visit `skyline.github.com` + enter Konami Code (↑↑↓↓←→←→BA) for retro 80s mode |
-| Spooky contribution graph | Shows up automatically every Halloween 🎃 |
-
----
-
-[![](https://visitcount.itsvg.in/api?id=alexcatdad&icon=0&color=0)](https://visitcount.itsvg.in)
+Get in touch at [github@escu.dev](mailto:github@escu.dev) or find me on [Instagram](https://www.instagram.com/alexcatdad/).

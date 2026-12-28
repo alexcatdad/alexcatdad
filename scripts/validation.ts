@@ -60,7 +60,7 @@ export function validateProfile(raw: string, prompt: string) {
   const asOf = profile.custom?.workPreferences?.asOf;
   checkDate(modified, "meta.lastModified");
   checkDate(asOf, "workPreferences.asOf");
-  if (asOf > modified) throw Error("Availability postdates the profile");
+  if (asOf > modified) throw Error("Work preferences postdate the profile");
   for (const role of profile.work ?? []) {
     const contract = role.custom?.contract;
     if (role.name === "Asource" && !role.endDate && !contract)
@@ -69,7 +69,7 @@ export function validateProfile(raw: string, prompt: string) {
     checkDate(contract.statusAsOf, "contract.statusAsOf");
     if (!role.startDate || contract.statusAsOf < role.startDate || contract.statusAsOf > modified)
       throw Error("Contract status falls outside the profile timeline");
-    if (!role.endDate || contract.scheduledEnd !== undefined) {
+    if (contract.scheduledEnd !== undefined) {
       checkDate(contract.scheduledEnd, "contract.scheduledEnd");
       if (
         contract.scheduledEnd < role.startDate ||
