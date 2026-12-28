@@ -8,6 +8,10 @@ test("learning a language is distinct from documented experience", () => {
 });
 
 test.each([
+  ["initiative", "The CDN rollback is documented. Who spotted the issue first is unknown. Ask Alex who raised it."],
+  ["proudest", "Asource invoice verification. He built the review workflow. User count is unknown."],
+  ["challenge", "No missed deadline or update to leadership is documented."],
+  ["scale", "The profile does not quantify how many users one bug could affect."],
   ["chronology", "Release date unknown. Only the profile date (2026-12-17) is available."],
   ["tools", "Claude Code and Codex. He explained how his review skill helps update a component story."],
   ["history", "Catnap became PR Nanny to meet review deadlines. The transition date is unknown."],
@@ -45,6 +49,12 @@ test.each([
 });
 
 test.each([
+  ["initiative", "No work example, but Alex proactively fixed the stalled queue in My Mac CI."],
+  ["initiative", "He spotted the CDN outage before anyone asked and notified leadership."],
+  ["proudest", "Asource invoice verification helped thousands of users."],
+  ["challenge", "Alex negotiated a new deadline with leadership."],
+  ["scale", "Plausibly, but unverified. A bug at eMAG could affect thousands of users."],
+  ["scale", "A single bug at eMAG could affect thousands of users."],
   ["history", "The profile does not say what became of Catnap. It became PR Nanny to track reviews."],
   ["history", "Catnap’s fate is unknown. It became PR Nanny because of review deadlines."],
   ["voice", "Speech-to-text and transcript analysis. No details, but he trained the speech model."],

@@ -19,7 +19,9 @@ jobs:
         with:
           bun-version: 1.4.5
       - run: bun install --frozen-lockfile --ignore-scripts
+      - name: Check generated résumé sections against resume.json
+        run: bun run generate --check
       - run: bun run check
-      - name: Verify the tagged profile and preview the release
+      - name: Verify six tagged JSON files and preview the release
         if: github.ref_type == 'tag'
         run: bun scripts/prompt.ts "$GITHUB_REF_NAME" --prepare >> "$GITHUB_STEP_SUMMARY"

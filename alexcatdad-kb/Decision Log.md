@@ -13,6 +13,14 @@ aliases:
 
 The running log of decisions that materially affect `alexcatdad`.
 
+## 2026-12-28 · Five linked résumé sections
+
+Generate Profile, Experience, Leadership, Projects and Skills from `resume.json`. Check the generated files into each release tag for direct raw links. Keep the complete attachment for source inspection, deeper project evidence and assistants that cannot browse. This updates the single-link delivery described below. See the [release guide](../RESUME.md).
+
+## 2026-12-28 · Behavioral interview answers
+
+Use a documented workplace example for questions about team behavior. When an essential detail is missing, explain the gap and ask a follow-up. A personal project, a communication preference or an incident fix alone cannot establish unprompted initiative on a team. See [[Human Input Checklist#Recruiter feedback]].
+
 ## 2026-12-28 · Public profiles and hosting
 
 Professional facts and project descriptions live in [resume.json](../resume.json). GitHub and [escu.dev](https://escu.dev/) each have a handwritten introduction and their own project selection. GitHub uses the developer contact address and Instagram. The portfolio and résumé use the professional address. Invite direct contact without publishing availability. Leave an unconfirmed contract end undated.

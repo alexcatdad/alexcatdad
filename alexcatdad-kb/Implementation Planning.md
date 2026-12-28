@@ -45,7 +45,7 @@ Keep project sources in their own repositories. Follow the [migration guide](htt
 
 ## Profile delivery
 
-Maintain the [JSON profile](../resume.json) and [attachment prompt](../prompt.md) together. Use the [release guide](../RESUME.md) to prepare a version with a copyable prompt and tagged links. Draft edits stay separate from released versions. Website integration is a separate step.
+Maintain the [JSON profile](../resume.json) and [attachment prompt](../prompt.md) together. Regenerate the five public views with `bun run generate` and test the versioned prompt in a fresh Gemini Auto chat. Use the [release guide](../RESUME.md) to prepare a version with a copyable prompt and tagged links. Draft edits stay separate from released versions. Website integration is a separate step.
 
 ## Success Criteria
 
