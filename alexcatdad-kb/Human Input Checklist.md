@@ -18,7 +18,7 @@ The running list of tasks that require a real human to provide access, credentia
 
 ## Credentials And Access
 
-- [ ] Confirm the Cloudflare GitHub app can build each project from its deploy branch.
+- [x] Verify Cloudflare GitHub app access to all seven project repositories.
 
 ## Environment And Tooling Decisions
 
