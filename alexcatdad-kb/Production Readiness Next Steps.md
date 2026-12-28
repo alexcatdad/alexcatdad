@@ -22,7 +22,8 @@ The focused checklist for getting `alexcatdad` from “working enough to demo”
 - [x] Verify [résumé v1.0.2](https://github.com/alexcatdad/alexcatdad/releases/tag/resume-v1.0.2) after [tag validation](https://github.com/alexcatdad/alexcatdad/actions/runs/52290089603). Both anonymous downloads match the attested files.
 - [x] Match the [portfolio deployment](https://github.com/alexcatdad/alexcatdad.github.io/actions/runs/52290506212) to the Cloudflare build of `46a2aa8da06d`. Check the live project selection, direct contact link, work and print dates, and legacy query and fragment forwarding.
 - [x] Configure one deploy-only Workers Builds trigger per project. Check the first automatic build before binding each custom domain.
-- [ ] Verify HTTPS and legacy links for Cat Tower, EU E-Invoice Canonical, My Mac CI, Paw Proxy, PR Nanny, Purrlucent and Scratchpad docs.
+- [x] Verify HTTPS and Pages redirects with query strings and fragments for [My Mac CI](https://my-mac-ci.escu.dev/), [Paw Proxy](https://paw-proxy.escu.dev/), [PR Nanny](https://pr-nanny.escu.dev/), [Purrlucent](https://purrlucent.escu.dev/), [Cat Tower](https://cat-tower-game.escu.dev/) and [Scratchpad docs](https://scratchpad.escu.dev/). Check the shared app icons, Storybook links, game startup and installation guide.
+- [x] Match the [EU E-Invoice Canonical deployment](https://github.com/alexcatdad/eu-einvoice-canonical/actions/runs/52327231327) to Cloudflare build source `4dd448bb6d4e`. Verify that the [original Pages site](https://alexcatdad.github.io/eu-einvoice-canonical/) forwards the homepage, CLI guide, API reference and corpus report to [the new site](https://eu-einvoice-canonical.escu.dev/) with queries and fragments intact. All five schema and format files remain directly available at both origins with identical SHA-256 digests.
 
 ## Priority Order
 
