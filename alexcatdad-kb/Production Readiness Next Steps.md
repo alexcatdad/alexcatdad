@@ -19,7 +19,9 @@ The focused checklist for getting `alexcatdad` from “working enough to demo”
 ## Public profiles
 
 - [x] Verify matching résumé and prompt hashes in the v1.0.1 portfolio snapshot, the portfolio redirect and USB Boop.
-- [ ] Verify the next immutable release and portfolio exports together.
+- [x] Verify [résumé v1.0.2](https://github.com/alexcatdad/alexcatdad/releases/tag/resume-v1.0.2) after [tag validation](https://github.com/alexcatdad/alexcatdad/actions/runs/52290089603). Both anonymous downloads match the attested files.
+- [x] Match the [portfolio deployment](https://github.com/alexcatdad/alexcatdad.github.io/actions/runs/52290506212) to the Cloudflare build of `46a2aa8da06d`. Check the live project selection, direct contact link, work and print dates, and legacy query and fragment forwarding.
+- [x] Configure one deploy-only Workers Builds trigger per project. Check the first automatic build before binding each custom domain.
 - [ ] Verify HTTPS and legacy links for Cat Tower, EU E-Invoice Canonical, My Mac CI, Paw Proxy, PR Nanny, Purrlucent and Scratchpad docs.
 
 ## Priority Order
