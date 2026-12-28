@@ -2,6 +2,7 @@
   "name": "alexcatdad-profile",
   "private": true,
   "scripts": {
+    "generate": "bun scripts/sections.ts",
     "check": "bun test",
     "evaluate": "bun run scripts/evaluate.ts"
   },

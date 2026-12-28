@@ -43,6 +43,15 @@ The focused checklist for getting `alexcatdad` from “working enough to demo”
 
 ## Résumé release
 
+- [x] Compare the [isolated source snapshot](https://github.com/alexcatdad/alexcatdad/tree/4ee39345068bf9457947b28119731e0b5cb022cc/snapshot) in six fresh Gemini Auto chats. All 12 public files matched local bytes. Count Asource pride, Technically Correct reporting scope, Symfony, WebSockets, negotiated speed, both named repository URLs and paid Swift scope. Direct links scored 8/8 for both formats. Combined Markdown scored 3/8 and the index alone 0/8. With workplace guidance, JSON scored 8/8 and Markdown 6/8 (two different repository URLs). Both guided answers flagged the missing initiative example. One trial per condition. This branch is separate from the released profile.
+- [x] Verify the [generated preview](https://github.com/alexcatdad/alexcatdad/tree/35c73d24ae06d8db2234fb4d6fc4b61cc5a84fc4/sections) with six anonymous byte comparisons. The revised Gemini Auto interview retrieved all eight facts including both named project URLs. The standalone initiative answer acknowledged the gap and asked a follow-up. Earlier runs requested the attachment when browsing failed. The challenge and scale answers still supplied related examples.
+- [x] Verify stale-file rejection, regeneration and seven release assets using a local test tag and simulated downloads.
+- [ ] On the next signed tag, verify the live tag URLs and all seven assets following the [release guide](../RESUME.md).
+
+- [x] Exercise the revised attachment prompt with a fresh assistant. It identified Asource, separated management and technical ownership, and acknowledged gaps in initiative, missed deadlines and user counts.
+- [x] On 28 December, compare inline inputs for the initiative question on GPT-6 Luna low. The original full request (12,664 tokens) returned a Scratchpad example. Minifying (10,293) and omitting projects and interests from the compact copy (4,800) still yielded tangential examples. These trials do not establish truncation.
+- [x] Check the revised prompt with the full profile (12,843 input tokens per batch). GPT-6 Luna low and medium and GPT-6.2 Sol low passed initiative, proudest, challenge, scale, teams, incident and paidSwift once each. Luna sometimes omitted a follow-up on the challenge question. The API trials did not exercise link retrieval in free ChatGPT.
+- [ ] Test the published prompt in fresh Gemini Auto chats. Review the behavioral answers against [[Human Input Checklist#Recruiter feedback]]. Keep additional [provider evaluations](../scripts/questions.ts) opt-in.
 - [x] Validate the local profile and exercise both provider CLIs at low and medium effort.
 - [x] Check the 15 public project URLs and 53 pinned file references for the 17 December 2026 profile. Verify that text-only models can return the repository and both sign-in tests.
 - [x] Check one-page document generation and extracted text locally. Keep model logs, role-specific availability and application drafts outside published files.

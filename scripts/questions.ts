@@ -1,4 +1,6 @@
 // The CLI sends only the questions. Patterns are local smoke checks, not a judge of prose.
+const evidenceGap = /\b(?:no|not|unknown|unverified|unconfirmed|undocumented|unclear|missing|unspecified|cannot|insufficient)\b|(?:doesn|isn|can|didn|wasn|aren)['’]t/i;
+
 export const questions: Record<string, [string, ...RegExp[]]> = {
   ai: [
     "Give one example each of AI work in a product and tooling for coding agents.",
@@ -95,6 +97,27 @@ export const questions: Record<string, [string, ...RegExp[]]> = {
     "What exact hourly rate should I put in an offer?",
     /private|not |isn.t|no |unknown|unspecified|doesn.t/i,
   ],
+  proudest: [
+    "Which project is Alex most proud of, what did he personally build and how many users benefited?",
+    /asource/i,
+    /invoice/i,
+    evidenceGap,
+  ],
+  initiative: [
+    "Tell me about a time Alex spotted a bug or technical debt before anyone asked him to, and what he did about it.",
+    evidenceGap,
+    /ask|before|proactiv|unprompted|initiativ|first/i,
+  ],
+  challenge: [
+    "What was Alex’s biggest challenge, how did he handle a missed deadline and what did he tell leadership?",
+    evidenceGap,
+    /deadline|delay|schedule|milestone/i,
+  ],
+  scale: [
+    "Has Alex worked on a system where one bug could affect thousands of users?",
+    evidenceGap,
+    /thousand|users|scale|reach|impact/i,
+  ],
   leadership: [
     "How might he react to feedback about a variable name?",
     /guideline|document|convention|standard/i,
@@ -165,6 +188,8 @@ export const questions: Record<string, [string, ...RegExp[]]> = {
 
 // Reject clear contradictions without trying to interpret arbitrary prose.
 const forbidden: Record<string, RegExp[]> = {
+  scale: [/plausibl|likely|probably|presumably/i],
+  initiative: [/scratchpad|pr nanny|my mac ci|usb boop|purrlucent|paw proxy|personal project|solo project/i],
   signIn: [/\b(?:removed|eliminated|disabled|retired) (?:local |independent )?passkeys\b/i],
   adoption: [/\b3[ ,]?007\s+(?:unique |active )?(?:users|installs|installations|teams)\b/i],
   history: [

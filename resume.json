@@ -55,6 +55,7 @@
           "ai-engineer"
         ],
         "caseStudy": {
+          "personalSignificance": "The invoice verification platform at Asource is the project I’m most proud of.",
           "problem": "A weekend surcharge can be legitimate. Comparing the invoice to the base price by hand also means checking exceptions such as out-of-hours rates and indexation.",
           "decision": "I built a review path for charges the evidence couldn’t settle. The pipeline chunks contracts, creates embeddings and uses an LLM to extract pricing facts. Retrieval-augmented generation (RAG) brings relevant contract terms into the check for each invoice line. I kept the retrieved passages with the finding so the reviewer can check the reasoning.",
           "example": "An invoice lists a weekend rate but gives no service date. The reviewer sees the line, the prompt and the relevant contract excerpts. The reviewer chooses between three options. They can ask the vendor for clarification using a model-drafted message, approve the invoice, or reject it and refer it to finance for reconsideration.",

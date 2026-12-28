@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
 import { validateProfile } from "./validation";
+import { sectionFiles, sections } from "./sections";
 import { pinnedPrompt, prompt, releaseNotes, verifySource } from "./prompt";
 import { review, questions } from "./questions";
 
@@ -77,16 +78,29 @@ test("project URLs are distinct public repository links", () => {
   for (const url of urls) expect(url).toMatch(/^https:\/\/github\.com\/alexcatdad\/[\w.-]+$/);
 });
 
-test("share prompt uses the same release tag for retrieval and inspection", () => {
+test("the five generated files match the source and preserve recruiter evidence", async () => {
+  const files = await sectionFiles();
+  expect(files.map(f => f.path)).toEqual(Object.keys(sections).map(name => `sections/${name}.json`));
+  const [intro, experience, leadership, projects, skills] = files.map(f => JSON.parse(f.text));
+  expect(intro.basics).toEqual(profile.basics);
+  expect(intro.caseStudies.find(c => c.name === "Asource").personalSignificance).toContain("most proud");
+  expect(experience.work.map(r => r.name)).toEqual(profile.work.map(r => r.name));
+  expect(experience.work.find(r => r.name === "eMAG").highlights.join(" ")).toContain("Symfony");
+  expect(leadership.work.find(r => r.name === "Technically Correct")).toMatchObject({ directReports: 5, teamSize: 24 });
+  expect(projects.projects.map(p => p.url)).toEqual(profile.projects.map(p => p.url));
+  expect(skills.skills).toEqual(profile.skills);
+});
+
+test("the release prompt routes workplace questions to five direct links and keeps the attachment fallback", () => {
   const tag = "resume-v12.34.0";
   const pinned = pinnedPrompt(tag);
-  expect(pinned).toContain(
-    `https://raw.githubusercontent.com/alexcatdad/alexcatdad/refs/tags/${tag}/resume.json`,
-  );
-  expect(pinned).toContain(`https://github.com/alexcatdad/alexcatdad/blob/${tag}/resume.json`);
+  expect(pinned.match(/https:\/\/raw\.githubusercontent\.com/g)).toHaveLength(5);
+  for (const name of ["profile", "experience", "leadership", "projects", "skills"])
+    expect(pinned).toContain(`https://raw.githubusercontent.com/alexcatdad/alexcatdad/refs/tags/${tag}/sections/${name}.json`);
   expect(prompt).toContain("the attached resume.json");
   expect(pinned).not.toContain("the attached resume.json");
-  expect(pinned).toContain("If you can’t, ask me for the file before answering.");
+  expect(pinned).toContain("ask for the full resume.json");
+  expect(pinned).toContain("Exclude personal projects");
 });
 
 test("review flags missing answers, invented dates and price guesses", () => {
@@ -121,16 +135,17 @@ test("source verification uses the tagged file in the publishing repository with
   const tag = "resume-v0.0.0";
   const repo = "sample/profile";
   const local = JSON.stringify({ basics: { name: "Sample" } });
-  const rawUrl = `https://raw.githubusercontent.com/${repo}/refs/tags/${tag}/resume.json`;
-  const pinned = pinnedPrompt(tag, repo);
-  expect(pinned).toContain(rawUrl);
-  expect(pinned).toContain(`https://github.com/${repo}/blob/${tag}/resume.json`);
-
-  await verifySource(tag, repo, local, async (input, options) => {
-    expect(input).toBe(rawUrl);
+  const base = `https://raw.githubusercontent.com/${repo}/refs/tags/${tag}/`;
+  const files = [{ path: "resume.json", text: local }, ...await sectionFiles()];
+  const seen: string[] = [];
+  await verifySource(tag, repo, files, async (input, options) => {
+    seen.push(input);
     expect(options.redirect).toBe("error");
-    return new Response(local);
+    return new Response(files.find(f => input === base + f.path)?.text);
   });
+  expect(seen.sort()).toEqual(files.map(f => base + f.path).sort());
+  expect(releaseNotes(tag, repo)).toContain(`https://github.com/${repo}/blob/${tag}/resume.json`);
+  await expect(verifySource(tag, repo, files, async () => new Response(local))).rejects.toThrow("sections/");
 });
 
 test("prompt and source verification reject invalid tags and repository paths before fetching", async () => {
@@ -163,7 +178,7 @@ test("prompt and source verification reject invalid tags and repository paths be
   };
   for (const [invalidTag, invalidRepo] of invalidSources) {
     expect(() => pinnedPrompt(invalidTag, invalidRepo)).toThrow();
-    await expect(verifySource(invalidTag, invalidRepo, "{}", get)).rejects.toThrow();
+    await expect(verifySource(invalidTag, invalidRepo, [], get)).rejects.toThrow();
   }
   expect(requests).toBe(0);
 });
@@ -172,7 +187,7 @@ test("source verification rejects partial, mismatched and unavailable public cop
   const local = JSON.stringify({ basics: { name: "Sample" } });
   for (const [body, status] of [["{}", 200], [local + "\n", 200], [local, 206], [local, 404]] as const) {
     await expect(
-      verifySource("resume-v1.2.3", "sample/profile", local, async () => new Response(body, { status })),
+      verifySource("resume-v1.2.3", "sample/profile", [{ path: "resume.json", text: local }], async () => new Response(body, { status })),
     ).rejects.toThrow("unavailable");
   }
 });
